@@ -1,0 +1,6 @@
+Flask==2.3.3
+Flask-SQLAlchemy==3.0.5
+Flask-Migrate==4.0.4
+SQLAlchemy==2.0.19
+pytest==7.4.0
+pytest-flask==1.2.0
